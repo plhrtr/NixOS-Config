@@ -12,11 +12,9 @@
     ../../modules/home-manager/programs/terminal.nix
     ../../modules/home-manager/programs/git.nix
     ../../modules/home-manager/programs/tmux.nix
-    ../../modules/home-manager/programs/spotify.nix
     ../../modules/home-manager/programs/code/code.nix
     ../../modules/home-manager/programs/anki.nix
     ../../modules/home-manager/programs/zathura.nix
-    ../../modules/home-manager/programs/nextcloud-client.nix
     ../../modules/home-manager/programs/text_editor/text_editor.nix
 
     # Desktop Environment

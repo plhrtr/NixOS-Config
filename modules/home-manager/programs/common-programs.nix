@@ -17,6 +17,7 @@
     steam-run # Run apps in the steam FHS environment
 
     # Apps
+    spotify
     nextcloud-client
     inkscape
     gimp

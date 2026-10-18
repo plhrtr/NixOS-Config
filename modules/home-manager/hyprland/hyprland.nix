@@ -20,7 +20,6 @@
     packages = with pkgs; [
       playerctl
       brightnessctl
-      power-profiles-daemon
     ];
   };
 
