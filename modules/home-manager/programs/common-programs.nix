@@ -14,11 +14,10 @@
     warp
 
     # Misc
-    satty # screenshot annotator
     steam-run # Run apps in the steam FHS environment
-    nextcloud-client
 
     # Apps
+    nextcloud-client
     inkscape
     gimp
     darktable

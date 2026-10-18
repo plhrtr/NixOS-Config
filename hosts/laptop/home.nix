@@ -4,6 +4,9 @@
 
   imports = [
     ../../modules/home-manager/shell/default.nix
+    ../../modules/home-manager/electron-wayland.nix
+
+    # Programs
     ../../modules/home-manager/programs/common-programs.nix
     ../../modules/home-manager/programs/browser.nix
     ../../modules/home-manager/programs/terminal.nix
@@ -14,11 +17,15 @@
     ../../modules/home-manager/programs/anki.nix
     ../../modules/home-manager/programs/zathura.nix
     ../../modules/home-manager/programs/nextcloud-client.nix
+    ../../modules/home-manager/programs/text_editor/text_editor.nix
+
+    # Desktop Environment
     ../../modules/home-manager/hyprland/hyprland.nix
     ../../modules/home-manager/gtk.nix
-    ../../modules/home-manager/electron-wayland.nix
-    ../../modules/home-manager/lazyvim/lazyvim.nix
     ../../modules/home-manager/vicinae.nix
+    ../../modules/home-manager/noctalia.nix
+    ../../modules/home-manager/matugen/matugen.nix
+
   ];
 
   home = {

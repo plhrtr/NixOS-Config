@@ -2,11 +2,6 @@
 set = false
 command = ""
 
-[templates.hyprpaper]
-input_path = "./templates/hyprpaper.conf"
-output_path = "~/.config/hypr/hyprpaper.conf"
-post_hook = "pkill hyprpaper; uwsm app -- hyprpaper >/dev/null 2>&1 &"
-
 [templates.gtk3]
 input_path = './templates/gtk-colors.css'
 output_path = '~/.config/gtk-3.0/colors.css'

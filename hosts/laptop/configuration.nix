@@ -22,6 +22,8 @@
     efi.canTouchEfiVariables = true;
   };
 
+  # Kernel
+
   # Networking
   networking = {
     hostName = "paul";

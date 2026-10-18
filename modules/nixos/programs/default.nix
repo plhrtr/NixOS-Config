@@ -7,7 +7,6 @@
     curl
     wget
     vim
-    neovim
     htop
     btop
     tree

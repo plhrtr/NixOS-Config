@@ -16,6 +16,12 @@
       bind k select-pane -U
       bind j select-pane -D
 
+      # Use full color range
+      set -g default-terminal "tmux-256color"
+      set -as terminal-features ",xterm*:RGB"
+      set -as terminal-features ",ghostty:RGB"
+      set -as terminal-overrides ",xterm*:Tc"
+
       # Default colors 
       set -g status-bg                          "#130d07"
       set -gq @thm_bar_bg                       "#130d07"
@@ -35,6 +41,7 @@
 
       # Source the generated theme file
       source-file ~/.config/tmux/theme.conf
+      if-shell "test -f ~/.config/tmux/theme.conf" "source-file ~/.config/tmux/theme.conf"
 
       # Theme settings 
       set -g status "on"
