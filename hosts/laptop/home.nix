@@ -3,8 +3,9 @@
   nixpkgs.config.allowUnfree = true;
 
   imports = [
-    ../../modules/home-manager/shell/default.nix
-    ../../modules/home-manager/electron-wayland.nix
+    # Misc
+    ../../modules/home-manager/misc/electron-wayland.nix
+    ../../modules/home-manager/misc/gtk.nix
 
     # Programs
     ../../modules/home-manager/programs/common-programs.nix
@@ -19,11 +20,12 @@
 
     # Desktop Environment
     ../../modules/home-manager/hyprland/hyprland.nix
-    ../../modules/home-manager/gtk.nix
     ../../modules/home-manager/vicinae.nix
     ../../modules/home-manager/noctalia.nix
     ../../modules/home-manager/matugen/matugen.nix
 
+    # Shell
+    ../../modules/home-manager/shell/default.nix
   ];
 
   home = {
