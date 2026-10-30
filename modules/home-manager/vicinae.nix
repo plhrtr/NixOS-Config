@@ -6,14 +6,17 @@
       autoStart = true;
       environment = {
         USE_LAYER_SHELL = 1;
+        NIXOS_OZONE_WL = 1;
       };
     };
     settings = {
       pop_to_root_on_close = true;
       search_files_in_root = true;
       favicon_service = "twenty";
-      launcher_window = {
-        opacity = 0.9;
+      layer_shell = {
+        enabled = true;
+        keyboard_interactivity = "exclusive";
+        layer = "top";
       };
       theme = {
         light = {
@@ -30,7 +33,6 @@
         hyprland-monitors
         nix
         wifi-commander
-        # bluetooth
       ];
 
       providers = {

@@ -1,0 +1,187 @@
+[audio]
+enable_sounds = false
+
+[bar.default]
+background_opacity = 0.0
+font_weight = 700
+margin_ends = 0
+padding = 20
+shadow = false
+widget_spacing = 8
+
+[calendar]
+enabled = true
+
+    [calendar.account.personal_google]
+    type = "google"
+
+[hooks]
+wallpaper_changed = "matugen image -q --source-color-index 0 \"$NOCTALIA_WALLPAPER_PATH\""
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 660.0
+
+[location]
+address = "Karlsruhe, Germany"
+
+[lockscreen]
+blurred_desktop = true
+transition = [ "fade" ]
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@DP-2",
+    "lockscreen-login-box@eDP-1",
+    "lockscreen-widget-0000000000000001",
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = false
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 336.0
+    cx = 960.0
+    cy = 668.0
+    output = "eDP-1"
+    placement_height = 1200.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.59999999999999998
+        background_radius = 24.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 12.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = false
+        show_login_button = false
+        show_media = true
+        show_password_reveal = false
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 128.0
+    box_width = 272.0
+    cx = 960.0
+    cy = 440.0
+    output = "eDP-1"
+    placement_height = 1200.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+        color = "primary"
+        format = "{:%H}"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 128.0
+    box_width = 272.0
+    cx = 960.0
+    cy = 549.88677978515625
+    output = "eDP-1"
+    placement_height = 1200.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+        color = "tertiary"
+        format = "{:%M}"
+
+[nightlight]
+enabled = true
+
+[osd.kinds]
+media = false
+
+[shell.panel]
+control_center_placement = "floating"
+open_near_click_control_center = true
+
+[shell.screen_corners]
+enabled = true
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+[wallpaper]
+enabled = true
+
+    [wallpaper.default]
+    path = "/home/paul/Pictures/default-wallpaper.jpg"
+
+[widget.battery]
+display_mode = "graphic"
+
+[widget.brightness]
+enabled = false
+
+[widget.clipboard]
+enabled = false
+
+[widget.clock]
+format = "{:%d.%m %H:%M}"
+timezone = "Europe/Berlin"
+
+[widget.control-center]
+glyph = "layout-2-filled"
+
+[widget.launcher]
+enabled = false
+
+[widget.media]
+enabled = false
+
+[widget.notifications]
+enabled = false
+
+[widget.session]
+enabled = false
+
+[widget.tray]
+enabled = false
+
+[widget.wallpaper]
+enabled = false
+
+[widget.workspaces]
+active_pill_size = 3.0
+pill_scale = 0.59999999999999998
+show_labels = false

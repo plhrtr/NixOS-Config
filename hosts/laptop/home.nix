@@ -7,6 +7,9 @@
     ../../modules/home-manager/misc/electron-wayland.nix
     ../../modules/home-manager/misc/gtk.nix
 
+    # Shell
+    ../../modules/home-manager/shell/default.nix
+
     # Programs
     ../../modules/home-manager/programs/common-programs.nix
     ../../modules/home-manager/programs/browser.nix
@@ -20,12 +23,10 @@
 
     # Desktop Environment
     ../../modules/home-manager/hyprland/hyprland.nix
-    ../../modules/home-manager/vicinae.nix
-    ../../modules/home-manager/noctalia.nix
     ../../modules/home-manager/matugen/matugen.nix
+    ../../modules/home-manager/vicinae.nix
+    ../../modules/home-manager/noctalia/noctalia.nix
 
-    # Shell
-    ../../modules/home-manager/shell/default.nix
   ];
 
   home = {

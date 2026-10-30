@@ -9,13 +9,6 @@ output_path = '~/.config/gtk-3.0/colors.css'
 [templates.gtk4]
 input_path = './templates/gtk-colors.css'
 output_path = '~/.config/gtk-4.0/colors.css'
-post_hook = """
-sh -c '
-  pkill swaync
-  ags quit
-  uwsm app -- ags run ~/.config/ags/app.tsx >/dev/null 2>&1 &
-'
-"""
 
 [templates.obsidian]
 input_path = './templates/obsidian.css'
@@ -32,7 +25,7 @@ output_path = '~/.vscode/extensions/material-3/themes/Material 3-color-theme.jso
 [templates.vicinae]
 input_path = './templates/vicinae.toml'
 output_path = '~/.local/share/vicinae/themes/material.toml'
-post_hook = 'pgrep vicinae >/dev/null && uwsm app -- vicinae theme set material'
+post_hook = 'pgrep vicinae >/dev/null && uwsm app -- vicinae theme set material || true'
 
 [templates.hyprland]
 input_path = './templates/hyprland-colors.conf'
@@ -55,7 +48,7 @@ output_path = '~/.config/qt6ct/colors/matugen.conf'
 [templates.tmux]
 input_path = './templates/tmux.conf'
 output_path = '~/.config/tmux/theme.conf'
-post_hook = 'tmux source-file ~/.config/tmux/theme.conf'
+post_hook = 'pgrep tmux >/dev/null && tmux source-file ~/.config/tmux/theme.conf || true'
 
 [templates.zathura]
 input_path = './templates/zathurarc'
