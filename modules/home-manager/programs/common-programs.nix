@@ -27,5 +27,6 @@
     thunderbird
     discord
     valent
+    zotero
   ];
 }
