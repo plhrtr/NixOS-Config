@@ -6,6 +6,7 @@
     # Misc
     ../../modules/home-manager/misc/electron-wayland.nix
     ../../modules/home-manager/misc/gtk.nix
+    ../../modules/home-manager/misc/qt.nix
 
     # Shell
     ../../modules/home-manager/shell/default.nix
@@ -20,6 +21,7 @@
     ../../modules/home-manager/programs/anki.nix
     ../../modules/home-manager/programs/zathura.nix
     ../../modules/home-manager/programs/text_editor/text_editor.nix
+    ../../modules/home-manager/programs/ai-tooling.nix
 
     # Desktop Environment
     ../../modules/home-manager/hyprland/hyprland.nix

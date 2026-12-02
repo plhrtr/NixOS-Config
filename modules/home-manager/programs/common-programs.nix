@@ -28,5 +28,6 @@
     discord
     valent
     zotero
+    remmina
   ];
 }
