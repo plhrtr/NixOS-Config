@@ -40,8 +40,7 @@
       set -g window-active-style                "bg=#{@thm_bg},fg=#{@thm_fg}"
 
       # Source the generated theme file
-      source-file ~/.config/tmux/theme.conf
-      if-shell "test -f ~/.config/tmux/theme.conf" "source-file ~/.config/tmux/theme.conf"
+      source-file -q ~/.config/tmux/theme.conf
 
       # Theme settings 
       set -g status "on"
