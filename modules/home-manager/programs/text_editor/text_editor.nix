@@ -26,6 +26,7 @@
     settings = {
       theme = "material";
       editor = {
+        bufferline = "multiple";
         line-number = "relative";
         cursor-shape = {
           insert = "bar";

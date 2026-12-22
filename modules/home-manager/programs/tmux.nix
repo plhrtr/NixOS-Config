@@ -4,6 +4,8 @@
     enable = true;
     clock24 = true;
     extraConfig = ''
+      set -g mouse on
+
       # Split panes using | and -
       bind | split-window -h -c "#{pane_current_path}"
       bind - split-window -v -c "#{pane_current_path}"

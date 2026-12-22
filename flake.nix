@@ -15,6 +15,7 @@
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
     };
+    antigravity-nix.url = "github:jacopone/antigravity-nix";
   };
 
   nixConfig = {

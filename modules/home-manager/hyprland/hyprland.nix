@@ -20,6 +20,7 @@
     packages = with pkgs; [
       playerctl
       brightnessctl
+      hyprpicker
     ];
   };
 
